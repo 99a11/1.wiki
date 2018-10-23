@@ -1,1 +1,5 @@
-Welcome to the 1 wiki!
+**### 2018年10月04日久久热最新地址：^[99mm5.com](https://99mm5.com)^^^^[99a10.com](https://99a10.com)^[99a11.com](https://99a11.com)^
+请收藏这个页面。如果发现打不开或者被跳转的情况，请及时联系99recom@gmail.com 
+
+如最新网址失效请使用[免费翻墙工具](https://www.baacloud.net)访问本站永久网址[99re.com](http://99re.com)
+
