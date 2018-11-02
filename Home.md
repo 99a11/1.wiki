@@ -1,1 +1,1 @@
-99热最新地址发布页   [点击进入](https://github.com/99re/99re-/wiki/%E6%9C%80%E6%96%B0%E5%9C%B0%E5%9D%80)
+99热最新地址发布页   [点击进入](https://github.com/99re/1/wiki)
